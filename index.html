@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthony's Domain</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Top bar: dark mode toggle ===== -->
+  <div class="topbar">
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn" id="theme-btn">🌙 Dark mode</button>
+  </div>
+
+  <!-- ===== Header with typing title and profile picture ===== -->
+  <div class="header">
+    <div>
+      <h1><span class="typing" id="typing" data-text="Hi, I'm Anthony">Hi, I'm Anthony</span></h1>
+      <p>Welcome to my domain.</p>
+    </div>
+    <img src="Profile.jpg" alt="Profile picture of Anthony" class="profile" title="Spin me!">
+  </div>
+
+  <!-- ===== About me ===== -->
+  <div class="box" id="about">
+    <h2>About me</h2>
+    <ul>
+      <li>I'm from Dasmariñas, Philippines.</li>
+      <li>I'm into computer hardware, AI, games and anime.</li>
+      <li>I'm a computer science student.</li>
+    </ul>
+  </div>
+
+  <!-- ===== Things I like (hover chips) ===== -->
+  <div class="box">
+    <h2>Things I like</h2>
+    <p><small>(hover over them)</small></p>
+    <ul class="like-list">
+      <li>Local AI tools</li>
+      <li>Online Games</li>
+      <li>Building random stuff</li>
+      <li>Designing random blueprints</li>
+    </ul>
+  </div>
+
+  <!-- ===== Skills (bars animate when scrolled into view) ===== -->
+  <div class="box" id="skills">
+    <h2>Skills</h2>
+    <div class="skill">
+      <span>Local AI tools</span>
+      <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+    </div>
+    <div class="skill">
+      <span>Computer hardware</span>
+      <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+    </div>
+    <div class="skill">
+      <span>Python scripting</span>
+      <div class="skill-bar"><div class="skill-fill" data-level="55"></div></div>
+    </div>
+    <div class="skill">
+      <span>Wiring and repairs</span>
+      <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+    </div>
+    <div class="skill">
+      <span>Digital art and blueprint design</span>
+      <div class="skill-bar"><div class="skill-fill" data-level="50"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== Projects (filter buttons update the list) ===== -->
+  <div class="box" id="projects">
+    <h2>Projects</h2>
+    <div class="filters">
+      <button class="btn filter-btn active" data-filter="all">All</button>
+      <button class="btn filter-btn" data-filter="software">Software</button>
+      <button class="btn filter-btn" data-filter="design">Design</button>
+    </div>
+
+    <div class="project-grid">
+      <div class="project" data-category="software">
+        <h3>Local Gallery Server <span class="badge">In progress</span></h3>
+        <p>A Python web server that lets me browse and transfer my Pictures folder from my phone over Wi-Fi.</p>
+      </div>
+      <div class="project" data-category="software">
+        <h3>Live Game Translator <span class="badge">In progress</span></h3>
+        <p>An OCR-based overlay that translates a Japanese-only PC game on screen.</p>
+      </div>
+      <div class="project" data-category="software">
+        <h3>Game Streaming Setup <span class="badge">In progress</span></h3>
+        <p>Streams PC games from my laptop to my phone using Sunshine and Moonlight.</p>
+      </div>
+      <div class="project" data-category="software">
+        <h3>Personal AI Bot <span class="badge">In progress</span></h3>
+        <p>An Ollama-backed AI assistant that I set up to chat through Telegram.</p>
+      </div>
+      <div class="project" data-category="design">
+        <h3>Sea Beetle</h3>
+        <p>A jetski blueprint inspired by the Skipper from Haifuri. See it in <a href="Blueprints.html">Blueprints</a>.</p>
+      </div>
+      <div class="project" data-category="design">
+        <h3>Project Himpapawid</h3>
+        <p>An aircraft/drone unit blueprint inspired by Strike Witches. See it in <a href="Blueprints.html">Blueprints</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Random facts ===== -->
+  <div class="box">
+    <h2>Random Facts</h2>
+    <ul class="fact-list">
+      <li>I chose computer science because there are no other courses that fits my preference.</li>
+      <li>I don't like people.</li>
+      <li>I prefer deep talks than meaningless small ones.</li>
+      <li>Most of my energy is spent having conversations with my mind.</li>
+      <li>Wiring repairman of the house.</li>
+      <li>Mediocre at Arts and Story Writing.</li>
+    </ul>
+  </div>
+
+  <!-- ===== Interactive toys ===== -->
+  <div class="box">
+    <h2>Play around</h2>
+    <div class="widget-row">
+      <button class="btn" id="fact-btn">🎲 Tell me something random</button>
+      <button class="btn" id="counter-btn">👆 Clicks: <span id="counter">0</span></button>
+    </div>
+    <p id="fact-output"></p>
+  </div>
+
+  <!-- ===== Gallery links ===== -->
+  <div class="box">
+    <h2>Gallery</h2>
+    <ul class="buttons">
+      <li><a href="Arts.html">🎨 Arts</a></li>
+      <li><a href="Blueprints.html">📐 Old Blueprints</a></li>
+      <li><a href="Showcase.html">💻 Project Screenshots</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== Contact information and form ===== -->
+  <div class="box" id="contact">
+    <h2>Contact</h2>
+    <p>📍 Dasmariñas, Philippines<br>
+       ✉️ <a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></p>
+
+    <form id="contact-form">
+      <label for="c-name">Name</label>
+      <input type="text" id="c-name" required>
+
+      <label for="c-message">Message</label>
+      <textarea id="c-message" rows="4" required></textarea>
+
+      <button type="submit" class="btn">Send message</button>
+    </form>
+    <p id="form-status"></p>
+  </div>
+
+  <footer>Made by Anthony · Dasmariñas, Philippines</footer>
+
+</body>
+</html>

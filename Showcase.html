@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Screenshots</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← Back</a>
+    <button class="btn" id="theme-btn">🌙 Dark mode</button>
+  </div>
+
+  <p><small>Tip: click a screenshot to zoom in.</small></p>
+
+  <!-- Image file names: GalleryServer.png and TelegramBot.png -->
+  <div class="box">
+    <h2>Local Gallery Server <span class="badge">In progress</span></h2>
+    <figure>
+      <img class="gallery-img" src="GalleryServer.png" alt="Screenshot of the local gallery server">
+      <figcaption>A Python web server that lets me browse and transfer my Pictures folder from my phone over Wi-Fi.</figcaption>
+    </figure>
+  </div>
+
+  <div class="box">
+    <h2>Personal AI Bot <span class="badge">In progress</span></h2>
+    <figure>
+      <img class="gallery-img" src="TelegramBot.png" alt="Screenshot of the Telegram AI bot">
+      <figcaption>An Ollama-backed AI assistant that I set up to chat through Telegram.</figcaption>
+    </figure>
+  </div>
+
+  <div id="lightbox">
+    <button id="lightbox-close" aria-label="Close">&times;</button>
+    <img src="" alt="">
+    <p id="lightbox-caption"></p>
+    <p class="lb-hint">Click the picture to zoom more · click outside or press Esc to close</p>
+  </div>
+
+</body>
+</html>
